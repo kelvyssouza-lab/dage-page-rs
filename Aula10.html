@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerador de Cards de Depoimentos</title>
+  <link rel="stylesheet" href="Aula10.style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Gerador de Depoimentos</h1>
+    <button type="button" id="btn-theme">Alternar Tema</button>
+  </header>
+
+  <main>
+    <section class="form-container">
+      <h2>Novo Depoimento</h2>
+      
+      <input type="text" id="input-nome" placeholder="Digite seu nome">
+      
+      <textarea id="input-texto" rows="4" placeholder="Escreva seu depoimento..."></textarea>
+      
+      <label for="input-imagem" class="label-arquivo">Escolha uma foto do seu dispositivo:</label>
+      <input type="file" id="input-imagem" accept="image/*">
+      
+      <button type="button" id="btn-adicionar">Publicar Depoimento</button>
+    </section>
+
+    <section id="container-cards"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
